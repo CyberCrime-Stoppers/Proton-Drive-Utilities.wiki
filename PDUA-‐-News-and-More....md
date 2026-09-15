@@ -17,6 +17,15 @@ Welcome and Enjoy and hoping to hear great and not so great things from anyone t
 Thanks again. who does support this App and the developers around these great innovations.
 
 Great exciting News.
+_____________________________________________________________
+You can change the App Appearance to Dark, Light or Current system.
+
+Accessibility options will be built in and more options to come, near future.
+
+Also having the Ability to Use shortcut keys, will be implanted in the coming days.
+for though's who don't use a mouse.
+
+_____________________________________________________________
 
 **✅ Yes, you can now View Photos/Albums within the App (Still Limited Experience for now until further updates and improvements) You Can say now we have a Proton Drive Photo/Album Management. Without the need to manage Photos/Albums in Web Browser**
 
