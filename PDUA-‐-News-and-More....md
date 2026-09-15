@@ -1,5 +1,7 @@
 This App is intended to work with the Proton drive cli "binary file". This app can execute commands that are supported, their are plenty of options in the GUI within the app. so you don't have to use the Terminal.
 
+_____________________________________________________________
+
 --- It's been great that proton AG and their services provided us a tool for our personal need into our proton drive cloud. thanks to the
 improvements, and creating a to communicate to our proton drive cloud instance - happy to announce that the proton drive cli and the proton drive utility app can now import and export our personal data rather using the proton drive web interface.
 
